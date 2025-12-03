@@ -13,7 +13,7 @@ export const createChangelog = async (req, res) => {
       final_date,
     } = req.body;
 
-    if (!date || !tag || !category || !title || !short_description || !long_description) {
+    if (!date || !tag || !category || !title || !short_description) {
       return res.status(400).json({
         success: false,
         message: "Please fill all required fields",

@@ -12,7 +12,7 @@ const changelogSchema = new mongoose.Schema(
     title: { type: String, required: true },
 
     short_description: { type: String, required: true },
-    long_description: { type: String, required: true },
+    long_description: { type: String },
 
 
     reason: { type: String, default: "" },
